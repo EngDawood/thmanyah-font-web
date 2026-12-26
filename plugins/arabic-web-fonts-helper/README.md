@@ -16,7 +16,7 @@ This plugin (the skill and README) is MIT licensed, see `LICENSE`. That does not
 
 ## Font license note
 
-The font belongs to Thmanyah, and its license (https://font.thmanyah.com/licenses) allows personal use and does not authorize redistribution. Check it before using the font in commercial work.
+The font belongs to Thmanyah, and its license (https://font.thmanyah.com/licenses) covers personal use. Please check it before commercial use or redistribution.
 
 ## Links
 
