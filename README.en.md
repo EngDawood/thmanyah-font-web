@@ -6,8 +6,6 @@
 
 A community-maintained web package for the Thmanyah (ثمانية) font family — three families, five weights each. Drop a single `<link>` or CSS import into your project and start using the fonts immediately. No font files are bundled — fonts are served via jsDelivr CDN from this repository.
 
-> The Thmanyah font family is designed and owned by [Thmanyah (ثمانية)](https://thmanyah.com). This is a community package that provides a convenient CSS wrapper for web usage.
-
 ---
 
 [![NPM Version](https://img.shields.io/npm/v/@dawod/thmanyah-font-web)](https://www.npmjs.com/package/@dawod/thmanyah-font-web)
@@ -139,11 +137,5 @@ article p {
 | | Link |
 |---|---|
 | Try the font | [font.thmanyah.com](https://font.thmanyah.com/) |
-
----
-
-## License
-
-The Thmanyah font family is designed and owned by [Thmanyah (ثمانية)](https://thmanyah.com), and its official license covers personal use — details at [font.thmanyah.com/licenses](https://font.thmanyah.com/licenses), and the font itself is available from [font.thmanyah.com](https://font.thmanyah.com). Please check the license terms before self-hosting or redistributing the font files, or using them commercially; for enterprise or extended licensing, contact Thmanyah at [Ask@thmanyah.com](mailto:Ask@thmanyah.com).
 
 This package (CSS wrapper + CDN setup) is maintained by [@engdawood](https://github.com/engdawood).
