@@ -10,9 +10,6 @@ Community web package for the Thmanyah (ثمانية) Arabic font family: 3 fami
 - npm package: `@dawod/thmanyah-font-web`
 - Live demo: https://engdawood.github.io/thmanyah-font-web/
 
-## License note
-
-The font is designed and owned by Thmanyah, and its license (https://font.thmanyah.com/licenses) covers personal use. This package is a community effort, so point users to that license before commercial or client use, or any redistribution of the font files.
 
 ## Quick start (CDN, no install)
 
