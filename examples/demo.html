@@ -671,14 +671,17 @@
       html { scroll-behavior: auto; }
     }
   </style>
-  <!-- Vercel Web Analytics. The script exists only on Vercel, so skip GitHub Pages and local files. -->
+  <!-- Vercel Web Analytics and Speed Insights. The scripts exist only on Vercel, so skip GitHub Pages and local files. -->
   <script>
     if (location.protocol === "https:" && !location.hostname.endsWith(".github.io")) {
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-      var s = document.createElement("script");
-      s.defer = true;
-      s.src = "/_vercel/insights/script.js";
-      document.head.appendChild(s);
+      window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+      ["insights", "speed-insights"].forEach(function (name) {
+        var s = document.createElement("script");
+        s.defer = true;
+        s.src = "/_vercel/" + name + "/script.js";
+        document.head.appendChild(s);
+      });
     }
   </script>
 </head>
