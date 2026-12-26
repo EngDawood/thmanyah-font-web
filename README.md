@@ -187,12 +187,7 @@ article p {
 
 ## 📄 الترخيص
 
-خط ثمانية من تصميم وملكية [ثمانية](https://thmanyah.com). تفاصيل الترخيص في [font.thmanyah.com/licenses](https://font.thmanyah.com/licenses).
-
-> **⚠️ تنبيه بشأن الترخيص:** ترخيص خط ثمانية مخصص للاستخدام **الشخصي فقط**.
-> **لا يُجيز** الترخيص الرسمي استضافة ملفات الخط أو إعادة توزيعها أو تقديمها من خادمك الخاص أو CDN.
-> للحصول على الخط، زُر الموقع الرسمي مباشرةً: [font.thmanyah.com](https://font.thmanyah.com)
-> للاستخدام المؤسسي أو ترخيص موسّع، تواصل مع ثمانية على [Ask@thmanyah.com](mailto:Ask@thmanyah.com).
+خط ثمانية من تصميم وملكية [ثمانية](https://thmanyah.com)، وترخيصه الرسمي للاستخدام الشخصي — التفاصيل في [font.thmanyah.com/licenses](https://font.thmanyah.com/licenses)، وللحصول على الخط زُر [font.thmanyah.com](https://font.thmanyah.com). يرجى مراجعة شروط الترخيص قبل استضافة ملفات الخط أو إعادة توزيعها أو استخدامها مؤسسياً، وللترخيص الموسّع تواصل مع ثمانية على [Ask@thmanyah.com](mailto:Ask@thmanyah.com).
 
 حزمة الويب (إعداد CSS و CDN) بواسطة [@engdawood](https://github.com/engdawood).
 

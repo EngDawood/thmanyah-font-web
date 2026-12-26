@@ -144,11 +144,6 @@ article p {
 
 ## License
 
-The Thmanyah font family is designed and owned by [Thmanyah (ثمانية)](https://thmanyah.com). Font license details at [font.thmanyah.com/licenses](https://font.thmanyah.com/licenses).
-
-> **⚠️ License Notice:** The Thmanyah font license permits **personal use only**.
-> Self-hosting, redistributing, or serving the font files from your own server or CDN is **not permitted** under the official license.
-> Download the font directly from [font.thmanyah.com](https://font.thmanyah.com) for use on your own devices and projects.
-> For enterprise or extended licensing, contact Thmanyah at [Ask@thmanyah.com](mailto:Ask@thmanyah.com).
+The Thmanyah font family is designed and owned by [Thmanyah (ثمانية)](https://thmanyah.com), and its official license covers personal use — details at [font.thmanyah.com/licenses](https://font.thmanyah.com/licenses), and the font itself is available from [font.thmanyah.com](https://font.thmanyah.com). Please check the license terms before self-hosting or redistributing the font files, or using them commercially; for enterprise or extended licensing, contact Thmanyah at [Ask@thmanyah.com](mailto:Ask@thmanyah.com).
 
 This package (CSS wrapper + CDN setup) is maintained by [@engdawood](https://github.com/engdawood).
