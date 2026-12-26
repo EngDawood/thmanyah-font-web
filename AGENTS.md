@@ -63,8 +63,3 @@ There are no automated tests, linters, or CI checks on the CSS. Manual verificat
 2. Run `npm pack --dry-run` before publishing to confirm the tarball contains the four CSS files, all 30 binaries under `fonts/`, and the READMEs/`package.json` — 37 files, ~2.7 MB packed.
 3. After changing CDN URLs, verify one URL directly in a browser/curl to ensure the pinned commit resolves on jsDelivr.
 
-## Security and licensing considerations
-
-- **License is restrictive**: the Thmanyah font license (see <https://font.thmanyah.com/licenses>) permits **personal use only** and does not authorize hosting/redistributing the font files. This repo's CDN redistribution is a community effort at the maintainer's own risk — flag any license-sensitive change (e.g. bundling fonts into npm, adding new font files) to the maintainer instead of doing it silently.
-- npm publish in CI uses OIDC trusted publishing (no stored token); the repo itself contains no secrets.
-- Do not commit the gitignored vendor directories (`Thmanyah-Font-Family*/`, `tmp/`, otf files) — they contain the original licensed downloads.
