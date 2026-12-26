@@ -23,6 +23,7 @@ Key facts:
 - `index.html` — meta-refresh redirect to `examples/demo.html` (so GitHub Pages root works).
 - `public/image.png` — README banner image.
 - `README.md` (Arabic, primary) and `README.en.md` (English) — user docs. Keep both in sync when changing usage, weights, class names, or URLs.
+- `vercel.json` — serves the repo root as a static site on Vercel (no install or build step).
 - `.github/workflows/static.yml` — deploys the whole repo to GitHub Pages on every push to `main`.
 - `.github/workflows/publish.yml` — runs `npm publish` when a `v*` tag is pushed (npm **trusted publishing** via GitHub OIDC, Node 20 + latest npm; no token secret — requires the trusted publisher to be configured on npmjs.com).
 - `Thmanyah-Font-Family/`, `Thmanyah-Font-Family1/`, `*.zip`, `tmp/` — source/vendor material from the original font download; gitignored and/or excluded from npm. Do not modify or rely on them.
